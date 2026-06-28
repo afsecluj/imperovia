@@ -1,0 +1,359 @@
+[
+  {
+    "id": "h001",
+    "name": "Athénée Palace Hilton Bucharest",
+    "city": "București",
+    "country": "Romania",
+    "locationName": "Athénée Palace Hilton Bucharest",
+    "wikiTitle": "Athénée Palace Hilton Bucharest",
+    "priceRON": 980,
+    "stars": 5,
+    "description": "Historic five-star hotel in central Bucharest, near Revolution Square and the Romanian Athenaeum.",
+    "amenities": [
+      "Wi‑Fi",
+      "Breakfast",
+      "Spa",
+      "Parking",
+      "Air conditioning"
+    ]
+  },
+  {
+    "id": "h002",
+    "name": "Grand Hotel Bucharest",
+    "city": "București",
+    "country": "Romania",
+    "locationName": "Grand Hotel Bucharest",
+    "wikiTitle": "InterContinental Bucharest",
+    "priceRON": 910,
+    "stars": 5,
+    "description": "High-rise landmark hotel in central Bucharest, on University Square.",
+    "amenities": [
+      "Wi‑Fi",
+      "Breakfast",
+      "Spa",
+      "Parking",
+      "Air conditioning"
+    ]
+  },
+  {
+    "id": "h003",
+    "name": "JW Marriott Bucharest Grand Hotel",
+    "city": "București",
+    "country": "Romania",
+    "locationName": "JW Marriott Bucharest Grand Hotel",
+    "wikiTitle": "JW Marriott Bucharest Grand Hotel",
+    "priceRON": 1050,
+    "stars": 5,
+    "description": "Luxury hotel in Bucharest near the Palace of the Parliament.",
+    "amenities": [
+      "Wi‑Fi",
+      "Breakfast",
+      "Spa",
+      "Parking",
+      "Air conditioning"
+    ]
+  },
+  {
+    "id": "h004",
+    "name": "Palace Hotel Sinaia",
+    "city": "Sinaia",
+    "country": "Romania",
+    "locationName": "Palace Hotel Sinaia",
+    "wikiTitle": "Palace Hotel, Sinaia",
+    "priceRON": 620,
+    "stars": 4,
+    "description": "Historic hotel in Sinaia, close to the casino and mountain resort center.",
+    "amenities": [
+      "Wi‑Fi",
+      "Breakfast",
+      "Parking",
+      "Air conditioning"
+    ]
+  },
+  {
+    "id": "h005",
+    "name": "Grand Hotel Traian",
+    "city": "Iași",
+    "country": "Romania",
+    "locationName": "Grand Hotel Traian",
+    "wikiTitle": "Grand Hotel Traian",
+    "priceRON": 670,
+    "stars": 4,
+    "description": "Historic city-center hotel in Iași, facing Union Square.",
+    "amenities": [
+      "Wi‑Fi",
+      "Breakfast",
+      "Parking",
+      "Air conditioning"
+    ]
+  },
+  {
+    "id": "h006",
+    "name": "Aro Palace",
+    "city": "Brașov",
+    "country": "Romania",
+    "locationName": "Aro Palace",
+    "wikiTitle": "Aro Palace",
+    "priceRON": 740,
+    "stars": 5,
+    "description": "Classic hotel in Brașov, near the old town and Tampa mountain area.",
+    "amenities": [
+      "Wi‑Fi",
+      "Breakfast",
+      "Spa",
+      "Parking",
+      "Air conditioning"
+    ]
+  },
+  {
+    "id": "h007",
+    "name": "Hotel Timișoara",
+    "city": "Timișoara",
+    "country": "Romania",
+    "locationName": "Hotel Timișoara",
+    "wikiTitle": "Hotel Timișoara",
+    "priceRON": 530,
+    "stars": 4,
+    "description": "Central hotel on Opera Square in Timișoara.",
+    "amenities": [
+      "Wi‑Fi",
+      "Breakfast",
+      "Parking",
+      "Air conditioning"
+    ]
+  },
+  {
+    "id": "h008",
+    "name": "Radisson Blu Hotel, Cluj",
+    "city": "Cluj-Napoca",
+    "country": "Romania",
+    "locationName": "Radisson Blu Hotel, Cluj",
+    "wikiTitle": "Radisson Blu Hotel, Cluj",
+    "priceRON": 890,
+    "stars": 5,
+    "description": "Modern hotel in Cluj-Napoca near Central Park.",
+    "amenities": [
+      "Wi‑Fi",
+      "Breakfast",
+      "Spa",
+      "Parking",
+      "Air conditioning"
+    ]
+  },
+  {
+    "id": "h009",
+    "name": "Ritz Paris",
+    "city": "Paris",
+    "country": "France",
+    "locationName": "Ritz Paris",
+    "wikiTitle": "Ritz Paris",
+    "priceRON": 3200,
+    "stars": 5,
+    "description": "Legendary luxury hotel on Place Vendôme in Paris.",
+    "amenities": [
+      "Wi‑Fi",
+      "Breakfast",
+      "Spa",
+      "Parking",
+      "Restaurant"
+    ]
+  },
+  {
+    "id": "h010",
+    "name": "Hôtel de Crillon",
+    "city": "Paris",
+    "country": "France",
+    "locationName": "Hôtel de Crillon",
+    "wikiTitle": "Hôtel de Crillon",
+    "priceRON": 3400,
+    "stars": 5,
+    "description": "Historic palace hotel on Place de la Concorde in Paris.",
+    "amenities": [
+      "Wi‑Fi",
+      "Breakfast",
+      "Spa",
+      "Parking",
+      "Restaurant"
+    ]
+  },
+  {
+    "id": "h011",
+    "name": "Le Meurice",
+    "city": "Paris",
+    "country": "France",
+    "locationName": "Le Meurice",
+    "wikiTitle": "Le Meurice",
+    "priceRON": 3100,
+    "stars": 5,
+    "description": "Classic luxury hotel overlooking the Tuileries Garden in Paris.",
+    "amenities": [
+      "Wi‑Fi",
+      "Breakfast",
+      "Spa",
+      "Parking",
+      "Restaurant"
+    ]
+  },
+  {
+    "id": "h012",
+    "name": "Hotel Negresco",
+    "city": "Nice",
+    "country": "France",
+    "locationName": "Hotel Negresco",
+    "wikiTitle": "Hotel Negresco",
+    "priceRON": 2200,
+    "stars": 5,
+    "description": "Belle Époque seafront hotel on the Promenade des Anglais in Nice.",
+    "amenities": [
+      "Wi‑Fi",
+      "Breakfast",
+      "Spa",
+      "Parking",
+      "Sea view"
+    ]
+  },
+  {
+    "id": "h013",
+    "name": "The Savoy Hotel",
+    "city": "London",
+    "country": "United Kingdom",
+    "locationName": "The Savoy Hotel",
+    "wikiTitle": "Savoy Hotel",
+    "priceRON": 3000,
+    "stars": 5,
+    "description": "Historic luxury hotel on the Strand in London.",
+    "amenities": [
+      "Wi‑Fi",
+      "Breakfast",
+      "Spa",
+      "Parking",
+      "Restaurant"
+    ]
+  },
+  {
+    "id": "h014",
+    "name": "Hotel Adlon Kempinski Berlin",
+    "city": "Berlin",
+    "country": "Germany",
+    "locationName": "Hotel Adlon Kempinski Berlin",
+    "wikiTitle": "Hotel Adlon",
+    "priceRON": 2300,
+    "stars": 5,
+    "description": "Luxury hotel beside the Brandenburg Gate in Berlin.",
+    "amenities": [
+      "Wi‑Fi",
+      "Breakfast",
+      "Spa",
+      "Parking",
+      "Restaurant"
+    ]
+  },
+  {
+    "id": "h015",
+    "name": "Hotel Sacher Wien",
+    "city": "Vienna",
+    "country": "Austria",
+    "locationName": "Hotel Sacher Wien",
+    "wikiTitle": "Hotel Sacher",
+    "priceRON": 2450,
+    "stars": 5,
+    "description": "Famous luxury hotel opposite the Vienna State Opera.",
+    "amenities": [
+      "Wi‑Fi",
+      "Breakfast",
+      "Spa",
+      "Parking",
+      "Restaurant"
+    ]
+  },
+  {
+    "id": "h016",
+    "name": "Hotel Danieli",
+    "city": "Venice",
+    "country": "Italy",
+    "locationName": "Hotel Danieli",
+    "wikiTitle": "Hotel Danieli",
+    "priceRON": 2800,
+    "stars": 5,
+    "description": "Historic Venetian luxury hotel near St Mark's Square.",
+    "amenities": [
+      "Wi‑Fi",
+      "Breakfast",
+      "Restaurant",
+      "Air conditioning",
+      "Canal view"
+    ]
+  },
+  {
+    "id": "h017",
+    "name": "Hotel de Russie",
+    "city": "Rome",
+    "country": "Italy",
+    "locationName": "Hotel de Russie",
+    "wikiTitle": "Hotel de Russie",
+    "priceRON": 2900,
+    "stars": 5,
+    "description": "Luxury hotel between Piazza del Popolo and the Spanish Steps in Rome.",
+    "amenities": [
+      "Wi‑Fi",
+      "Breakfast",
+      "Spa",
+      "Parking",
+      "Restaurant"
+    ]
+  },
+  {
+    "id": "h018",
+    "name": "Hotel Arts Barcelona",
+    "city": "Barcelona",
+    "country": "Spain",
+    "locationName": "Hotel Arts Barcelona",
+    "wikiTitle": "Hotel Arts Barcelona",
+    "priceRON": 2200,
+    "stars": 5,
+    "description": "Seafront luxury hotel in Barcelona.",
+    "amenities": [
+      "Wi‑Fi",
+      "Breakfast",
+      "Spa",
+      "Parking",
+      "Sea view"
+    ]
+  },
+  {
+    "id": "h019",
+    "name": "Waldorf Astoria Amsterdam",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "locationName": "Waldorf Astoria Amsterdam",
+    "wikiTitle": "Waldorf Astoria Amsterdam",
+    "priceRON": 2600,
+    "stars": 5,
+    "description": "Canal-side luxury hotel in Amsterdam.",
+    "amenities": [
+      "Wi‑Fi",
+      "Breakfast",
+      "Spa",
+      "Parking",
+      "Restaurant"
+    ]
+  },
+  {
+    "id": "h020",
+    "name": "Grandhotel Pupp",
+    "city": "Karlovy Vary",
+    "country": "Czech Republic",
+    "locationName": "Grandhotel Pupp",
+    "wikiTitle": "Grandhotel Pupp",
+    "priceRON": 1600,
+    "stars": 5,
+    "description": "Historic spa hotel in Karlovy Vary.",
+    "amenities": [
+      "Wi‑Fi",
+      "Breakfast",
+      "Spa",
+      "Parking",
+      "Restaurant"
+    ]
+  }
+]
